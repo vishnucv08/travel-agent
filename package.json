@@ -1,0 +1,12 @@
+﻿{
+  "name": "travel-agent-prod",
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "express": "^4.19.2"
+  }
+}
